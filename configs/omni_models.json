@@ -1,0 +1,86 @@
+{
+  "policy": {
+    "omni_only": true,
+    "required_modalities": ["video", "audio"],
+    "description": "Dusheng-benchmark only evaluates native Omni models that jointly understand video and audio inputs."
+  },
+  "models": [
+    {
+      "key": "gemini-2.5-pro",
+      "display_name": "Gemini 2.5 Pro",
+      "provider": "gemini",
+      "model_id": "gemini-2.5-pro",
+      "is_omni": true,
+      "modalities": ["video", "audio", "text"],
+      "api_key_env": "GEMINI_API_KEY",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "notes": "Google native multimodal Omni model supporting joint video + audio."
+    },
+    {
+      "key": "gemini-2.5-flash",
+      "display_name": "Gemini 2.5 Flash",
+      "provider": "gemini",
+      "model_id": "gemini-2.5-flash",
+      "is_omni": true,
+      "modalities": ["video", "audio", "text"],
+      "api_key_env": "GEMINI_API_KEY",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "notes": "Fast Google native multimodal Omni model supporting joint video + audio."
+    },
+    {
+      "key": "qwen-omni-turbo",
+      "display_name": "Qwen-Omni-Turbo",
+      "provider": "openai_compatible",
+      "model_id": "qwen-omni-turbo",
+      "is_omni": true,
+      "modalities": ["video", "audio", "text"],
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "notes": "Alibaba Qwen Omni model via DashScope OpenAI-compatible API."
+    },
+    {
+      "key": "qwen3-omni-flash",
+      "display_name": "Qwen3-Omni-Flash",
+      "provider": "openai_compatible",
+      "model_id": "qwen3-omni-flash",
+      "is_omni": true,
+      "modalities": ["video", "audio", "text"],
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "notes": "Alibaba Qwen3 Omni model via DashScope OpenAI-compatible API."
+    },
+    {
+      "key": "qwen2.5-omni-7b",
+      "display_name": "Qwen2.5-Omni-7B (Local)",
+      "provider": "openai_compatible",
+      "model_id": "Qwen/Qwen2.5-Omni-7B",
+      "is_omni": true,
+      "modalities": ["video", "audio", "text"],
+      "api_key_env": "LOCAL_OMNI_API_KEY",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "notes": "Open-weights Qwen2.5-Omni-7B served via local OpenAI-compatible server (e.g., vLLM)."
+    },
+    {
+      "key": "minicpm-o-2.6",
+      "display_name": "MiniCPM-o 2.6 (Local)",
+      "provider": "openai_compatible",
+      "model_id": "openbmb/MiniCPM-o-2_6",
+      "is_omni": true,
+      "modalities": ["video", "audio", "text"],
+      "api_key_env": "LOCAL_OMNI_API_KEY",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "notes": "Open-weights MiniCPM-o 2.6 served via local OpenAI-compatible multimodal server."
+    },
+    {
+      "key": "mock-omni",
+      "display_name": "Mock Omni (Dry-Run)",
+      "provider": "mock",
+      "model_id": "mock-omni-v1",
+      "is_omni": true,
+      "modalities": ["video", "audio", "text"],
+      "api_key_env": "",
+      "base_url": "",
+      "notes": "Deterministic local stub for pipeline verification and CI testing only."
+    }
+  ]
+}

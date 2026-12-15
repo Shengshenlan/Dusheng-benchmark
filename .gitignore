@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# Raw video assets & local evaluation runs
+data/videos/*
+!data/videos/.gitkeep
+results/*
+!results/.gitkeep

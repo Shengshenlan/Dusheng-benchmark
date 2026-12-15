@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dusheng-benchmark"
+version = "0.1.0"
+description = "Video-based dice pip prediction benchmark exclusively for Omni multimodal models."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Shengshenlan" }
+]
+keywords = ["benchmark", "omni-model", "multimodal", "video", "audio", "dice-prediction"]
+dependencies = []
+
+[project.scripts]
+dusheng-bench = "dusheng_bench.runner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
